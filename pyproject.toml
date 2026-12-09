@@ -1,0 +1,17 @@
+[project]
+name = "gestion-commerce"
+version = "1.0.0"
+description = "Gestion financière pour commerçants : revenus, dépenses, budget, épargne et graphiques"
+requires-python = ">=3.10"
+dependencies = [
+  "flet==1.0.0",
+]
+
+[tool.flet]
+org = "com.commerce"
+product = "Gestion Commerce"
+company = "Gestion Commerce"
+copyright = "Gestion Commerce"
+
+[tool.flet.app]
+path = "src"
